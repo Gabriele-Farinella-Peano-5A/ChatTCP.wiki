@@ -4,7 +4,7 @@ La chat TCP è composta da:
 - Server: è sempre in ascolto, riceve messaggi dai vari client connessi e li inoltra a tutti.
 - Client: una volta inviato il messaggio al server si mette in ascolto.
 
-Il protocollo TCP (Trasmission Control Protocol) è molto più **AFFIDABILE** rispetto al protocollo UDP però la dimensione dei pacchetti è più grande e quindi è più lento.
+Il protocollo TCP (Trasmission Control Protocol) è molto più **AFFIDABILE** rispetto al protocollo UDP però il flusso di dati è più grande e quindi è più lento.
 
 ## _SERVER_
 
